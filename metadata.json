@@ -1,0 +1,6 @@
+{
+  "name": "Small File Organizer",
+  "description": "Upload multiple files, categorize by extension, preview folders, and download an organized ZIP archive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
